@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Procrastination Companion 🎯</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1><i class="fas fa-brain"></i> Procrastination Companion</h1>
+      <p class="tagline">Your brutally honest productivity buddy</p>
+    </header>
+
+    <div class="dashboard">
+      <div class="stats-card">
+        <h3><i class="fas fa-chart-line"></i> Today's Stats</h3>
+        <div class="stats">
+          <div class="stat-item">
+            <span class="stat-label">Focus Sessions</span>
+            <span class="stat-value" id="sessions-count">0</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label">Focus Time</span>
+            <span class="stat-value" id="focus-time">0m</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label">Success Rate</span>
+            <span class="stat-value" id="success-rate">0%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="focus-timer">
+        <h3><i class="fas fa-clock"></i> Focus Timer</h3>
+        <div class="timer-display" id="timer">25:00</div>
+        <div class="timer-controls">
+          <button onclick="startFocusTimer()" class="btn-primary">
+            <i class="fas fa-play"></i> Start Focus (25min)
+          </button>
+          <button onclick="pauseTimer()" class="btn-secondary">
+            <i class="fas fa-pause"></i> Pause
+          </button>
+          <button onclick="resetTimer()" class="btn-secondary">
+            <i class="fas fa-redo"></i> Reset
+          </button>
+          <button onclick="doneFocus()" class="btn-success">
+            <i class="fas fa-check-circle"></i> I Actually Focused
+          </button>
+        </div>
+        
+        <div class="preset-times">
+          <h4>Quick Sessions:</h4>
+          <button onclick="setTimer(5)" class="btn-small">5 min</button>
+          <button onclick="setTimer(15)" class="btn-small">15 min</button>
+          <button onclick="setTimer(25)" class="btn-small">25 min</button>
+          <button onclick="setTimer(50)" class="btn-small">50 min</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="features-grid">
+      <div class="feature-card">
+        <h3><i class="fas fa-tasks"></i> Quick Task List</h3>
+        <div class="task-input">
+          <input type="text" id="task-input" placeholder="Add a quick task...">
+          <button onclick="addTask()" class="btn-small"><i class="fas fa-plus"></i></button>
+        </div>
+        <ul id="task-list"></ul>
+        <small>Click to complete, double-click to remove</small>
+      </div>
+
+      <div class="feature-card">
+        <h3><i class="fas fa-bullhorn"></i> Motivation Zone</h3>
+        <div class="motivation-box">
+          <p id="motivation-text">Click for motivation!</p>
+          <button onclick="newMotivation()" class="btn-small">New Quote</button>
+        </div>
+        <div class="roast-box">
+          <p id="roast-text">Ready for a reality check?</p>
+          <button onclick="getRoast()" class="btn-small btn-danger">Roast Me</button>
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <h3><i class="fas fa-calendar-check"></i> Daily Goal</h3>
+        <div class="goal-tracker">
+          <input type="text" id="goal-input" placeholder="Today's main goal...">
+          <button onclick="setGoal()" class="btn-small">Set Goal</button>
+        </div>
+        <div class="goal-display">
+          <p><strong>Today's Goal:</strong> <span id="goal-text">Not set yet</span></p>
+          <div class="progress-bar">
+            <div class="progress-fill" id="goal-progress"></div>
+          </div>
+          <button onclick="updateProgress(25)" class="btn-tiny">+25%</button>
+          <button onclick="updateProgress(50)" class="btn-tiny">+50%</button>
+          <button onclick="updateProgress(100)" class="btn-tiny">Complete!</button>
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <h3><i class="fas fa-history"></i> Focus History</h3>
+        <div class="history-list" id="history-list">
+          <p>No focus sessions yet. Start your first one!</p>
+        </div>
+        <button onclick="clearHistory()" class="btn-small btn-danger">Clear History</button>
+      </div>
+    </div>
+
+    <div class="productivity-tips">
+      <h3><i class="fas fa-lightbulb"></i> Productivity Tips</h3>
+      <div class="tips-container">
+        <div class="tip">Break big tasks into 25-minute chunks</div>
+        <div class="tip">Turn off notifications during focus sessions</div>
+        <div class="tip">The first 5 minutes are the hardest - push through!</div>
+        <div class="tip">Reward yourself after completing a session</div>
+      </div>
+    </div>
+
+    <div id="message" class="message-box"></div>
+
+    <footer>
+      <p>Made with <i class="fas fa-heart" style="color:#ff4757;"></i> | 
+        Focus Sessions: <span id="total-sessions">0</span> | 
+        <button onclick="toggleDarkMode()" class="btn-tiny">Toggle Dark/Light</button>
+      </p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
