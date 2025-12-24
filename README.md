@@ -1,12 +1,10 @@
-# procrastination-companion
-A brutally honest productivity buddy that roasts you when you procrastinate.
-# 🚀 Procrastination Companion
+# Procrastination Companion
 A brutally honest productivity buddy that **helps you focus, roasts you when you procrastinate**, and celebrates when you actually get things done.
 Built for fun, self-awareness, and a little bit of tough love 😈💪
 
 ---
 
-## 🧠 Why I Built This
+## Why I Built This
 I procrastinate.  
 A LOT.
 Most productivity apps are too boring or too strict, so I built something different:
