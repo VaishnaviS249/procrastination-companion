@@ -42,3 +42,10 @@ This project turns productivity into a **game + conversation**, not a lecture.
 No frameworks. No backend. Just pure frontend creativity.
 
 ---
+## 🌍 Live Demo
+👉 **Live Project:**  
+https://procrastination-compa-git-d5ecab-vaishnavi-ss-projects-10671d30.vercel.app/
+
+📹 Demo link: https://drive.google.com/file/d/14NySMLM3Anxzhd_Qp6cZoDWApXICqc3Z/view?usp=sharing
+
+---
